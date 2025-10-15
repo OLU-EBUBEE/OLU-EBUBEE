@@ -13,9 +13,9 @@ Computer Science students at UB
 ---
 
 ### 🌐 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/preciousokoli)
-[![Portfolio](https://img.shields.io/badge/Website-PreciousCodes.com-pink?style=for-the-badge)](https://preciouscodes.com)
-[![Email](https://img.shields.io/badge/Email-Contact_me!-red?style=for-the-badge)](mailto:youremail@buffalo.edu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/precious-okoli-ebube)
+[![My Website](https://img.shields.io/badge/Website-PreciousCodes.com-pink?style=for-the-badge)](https://my-hub-preciouscodes.vercel.app)
+[![Email](https://img.shields.io/badge/Email-Contact_me!-red?style=for-the-badge)](mailto:bube.coliz@gmail.com)
 
 
 ✨ *“Turning ideas into code, and code into impact.”* ✨
